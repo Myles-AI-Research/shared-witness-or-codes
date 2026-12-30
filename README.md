@@ -12,7 +12,7 @@ Classical group tests suffice when the decoder knows nothing about the two attri
 
 ## Preprint update
 
-Version 1.0.1 uses the official JMLR preprint layout. It preserves the statements, proofs, measurements, caveats and Lean coverage of [v1.0.0](https://github.com/Myles-Li/shared-witness-or-codes/releases/tag/v1.0.0). The paper now includes a linked bibliography. The layout carries no implication of submission or acceptance.
+Version 1.0.1 uses the official JMLR preprint layout. It preserves the statements, proofs, measurements, caveats and Lean coverage of [v1.0.0](https://github.com/Myles-AI-Research/shared-witness-or-codes/releases/tag/v1.0.0). The paper now includes a linked bibliography. The layout carries no implication of submission or acceptance.
 
 ## Reproduce
 
@@ -47,7 +47,7 @@ python -B hard.py data > hard.jsonl
 python -B failures.py data
 ```
 
-To rebuild the [11-page PDF](paper.pdf), follow the [LaTeX build instructions](BUILD.md). They specify the official style revision, its SHA-256, the timestamp and a command for obtaining the style. The original [Typst source](paper.typ) remains available at its previous path for readers of v1.0.0. It belongs with the [v1.0.0 build script](https://github.com/Myles-Li/shared-witness-or-codes/blob/v1.0.0/build.py). The current build uses [paper.tex](paper.tex).
+To rebuild the [11-page PDF](paper.pdf), follow the [LaTeX build instructions](BUILD.md). They specify the official style revision, its SHA-256, the timestamp and a command for obtaining the style. The original [Typst source](paper.typ) remains available at its previous path for readers of v1.0.0. It belongs with the [v1.0.0 build script](https://github.com/Myles-AI-Research/shared-witness-or-codes/blob/v1.0.0/build.py). The current build uses [paper.tex](paper.tex).
 
 ## Read the measurements
 
@@ -57,7 +57,7 @@ The labels `acl` and `acl23` refer to 2024 and 2023. `alpha` uses lexical order.
 
 ## Reuse and provenance
 
-Cite *Pairing information in shared-witness queries*, [version 1.0.1](https://github.com/Myles-Li/shared-witness-or-codes/releases/tag/v1.0.1). Retain existing notices and identify changes. The study and initial screening arose from the AI4Math project. Codex assisted with research, software, proofs and writing. No external review is implied.
+Cite *Pairing information in shared-witness queries*, [version 1.0.1](https://github.com/Myles-AI-Research/shared-witness-or-codes/releases/tag/v1.0.1). Retain existing notices and identify changes. The study and initial screening arose from the AI4Math project. Codex assisted with research, software, proofs and writing. No external review is implied.
 
 - [MIT](LICENSE) covers the research scripts, [Pairing.lean](Pairing.lean) and the code examples in this README. The AI4Math build helpers [build.py](build.py) and [check_pdf.py](check_pdf.py) and the blank LaTeX starter are covered by the separate [MIT notice](STYLE-LICENSE). Keep the applicable notices when redistributing the code.
 - [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the original prose, article source, paper, tables and original compilation of numerical results to the extent copyright applies. SHA256SUMS is a file-integrity record. Embedded fonts and dependency output keep their own terms.
