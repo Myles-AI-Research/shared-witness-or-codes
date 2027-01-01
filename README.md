@@ -1,5 +1,7 @@
 # Pairing information in shared-witness queries
 
+[简体中文](README.zh.md)
+
 Two cast lists may share a first name and a surname without sharing a person. How many extra bits must a system keep to distinguish that case from a real match?
 
 [Research note](paper.pdf) · [LaTeX source](paper.tex) · [Build the PDF](BUILD.md) · [Lean proofs](Pairing.lean) · [Verification map and prior work](Verification.md) · [Measured runs](results/)
